@@ -46,4 +46,4 @@ It may be good to know some trivialities about the paper, for example:
 - You may be asked why you chose the paper, why you think it is interesting or relevant.  Be ready to answer that.
 - Remember: just because you are the ```moderator``` it does not mean you need to be able to answer people's technical questions.  Specially if you are a junior person (like an entry level PhD student), you may not know many of the answers.  Feel free to let people discuss among each other.  People should not look up to you for precise answers, but if someone does that on accident, you can always deflect the question with another question like:
 
-      *``can anyone contribute to answering Bob's question"?*
+      *can anyone contribute to answering Bob's question?*
