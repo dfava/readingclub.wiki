@@ -21,7 +21,7 @@
 - We will discuss while we read so,
   - bring your willingness to ask questions and
   - feel free to answer someone else's question 
-- Meetings will last about one hour.  If we don't finish the paper before the end of the hour and people are still interested, we may choose to continue the discussion on the next meeting.
+- Meetings will last two hours.  If we don't finish the paper before the end of the meeting and people are still interested, we may choose to continue the discussion on the next meeting.
 
 
 ### If you are the moderator
