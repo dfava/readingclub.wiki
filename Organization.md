@@ -1,7 +1,7 @@
 ### 1) Pick a paper
 
 - We will decide on a paper together
-  - Anyone can suggest a paper
+  - Anyone can suggest a paper (see the [tips for selecting a paper](https://github.com/dfava/readingclub/wiki/Tips-for-selecting-a-paper) before bringing a suggestion to the group).
   - Anyone can vote on a suggested paper
   - The most voted paper is selected for reading next
   - We will decide on a meeting day to discuss the selected paper.
