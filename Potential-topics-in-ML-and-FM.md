@@ -53,9 +53,9 @@ Potential topics around the intersection of Machine Learning and Formal Methods.
 #### 4.3.4 Synthesis and concurrent systems
 - For example, placement of atomic blocks, or barriers, locks, etc.
 - People:
- - [Martin Vechev](https://www.srl.inf.ethz.ch/vechev.php) (ETH)
- - [Pavol Černý](http://ecee.colorado.edu/pavol/) (Colorado Univ., Bolder)
- - [Thomas Henzinger](http://pub.ist.ac.at/~tah/) (IST, Austria)
+  - [Martin Vechev](https://www.srl.inf.ethz.ch/vechev.php) (ETH)
+  - [Pavol Černý](http://ecee.colorado.edu/pavol/) (Colorado Univ., Bolder)
+  - [Thomas Henzinger](http://pub.ist.ac.at/~tah/) (IST, Austria)
 
 #### 4.3.5 Learning programs from software repositories
 
