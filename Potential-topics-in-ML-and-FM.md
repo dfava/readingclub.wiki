@@ -1,3 +1,16 @@
+# Narrowing it down
+From the list of topics in the [Overview](https://github.com/dfava/readingclub/wiki/Potential-topics-in-ML-and-FM/_edit#overview) and other discussions, we compiled the following sub-list that seems interesting to the participants of our first meeting:
+
+- Probabilistic programming languages
+- Synthesis of programs
+- Explaining Machine learning
+- AI safety via abstract interpretation ([AI2](http://ai2.ethz.ch/))
+- Deep learning and theorem proving ([web](https://research.google.com/pubs/pub45813.html), [pdf](https://arxiv.org/pdf/1701.06972))
+- Invariant and specification learning
+
+From these topics we chose "explaining machine learning" to start with.
+
+# Overview
 Potential topics around the intersection of Machine Learning (ML), Formal Methods (FM), Programming Languages (PL) and Logic.
 
 We separate them in two classes:
