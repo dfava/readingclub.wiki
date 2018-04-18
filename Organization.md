@@ -2,19 +2,24 @@
 
 - We will decide on a paper together
   - Anyone can suggest a paper (see the [tips for selecting a paper](https://github.com/dfava/readingclub/wiki/Tips-for-selecting-a-paper) before bringing a suggestion to the group).
-  - Anyone can vote on a suggested paper
-  - The most voted paper is selected for reading next
-  - We will decide on a meeting day to discuss the selected paper.
+  - Anyone can voice their opinion about each other's suggestion
+  - The most welcomed paper is selected for reading next
   - If the paper you suggested is selected, you'll be asked to be the ```moderator``` (see below).
 
 ### 2) Meet
 
-- Once a meeting day is set, we will get together in a conference room
+- We will get together in a conference room
   - Print and bring the selected paper, a pen and paper to take notes
   - Unless you have a specific reason, **please do not bring a laptop** or an electronic gadget
-- We will read the selected paper together
-  - **There is no need to have read the paper beforehand** (that is, unless you are the moderator)
-  - If you are super interested or if you think it will help you keep up and contribute to the discussion, of course you are welcome to read the paper before the meeting.
+- Reading the paper
+  - Use your own judgement to figure out how much of the paper you should read before the meeting
+    - It depends on how much you want to get out of the discussion.
+
+        "You get out what you put in."
+
+    - If you are very interested or if you think it will help you keep up and contribute to the discussion, it will pay off to spend some time with the topic before the meeting
+    - On the other hand, you should not feel ashamed to join if you didn't have time to read.  Come anyway, listen, and try to learn.
+  - We will read parts of the selected paper together
 
 
 ### 3) Discuss!
@@ -26,7 +31,9 @@
 
 ### If you are the moderator
 
-If the paper your suggested was selected for discussion, then you are the ```moderator``` and you have a little bit of work to do.  Your job is to be somewhat familiar with the paper and to help contextualize the paper to the other participants.  So,
+If the paper your suggested was selected for discussion, then you are the ```moderator``` and you have a little bit of work to do.  
+On the "administrative side," please send the paper (PDF) to the reading club's mailing list and add a link to the reading club wiki.
+Most importantly, your job as moderator is to be somewhat familiar with the paper and to help contextualize the paper to the other participants.  So,
 
 **Before the meeting**
 
@@ -34,7 +41,7 @@ You should attempt to read the paper before the meeting.
 At least read the abstract and try to read the introduction and the conclusion.
 Since you suggested this paper to the group, you should also be able to say why you chose this paper.  What makes it interesting or relevant?
 
-It may be good to know some trivialities about the paper, for example:
+Be able to answer some trivialities about the paper, for example:
 
 - where was it published and when
 - what field is it most associated with
