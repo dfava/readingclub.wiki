@@ -4,9 +4,10 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
 - Probabilistic programming languages
 - Synthesis of programs
 - Explaining Machine learning
+- Random testing and ML
 - AI safety via abstract interpretation ([AI2](http://ai2.ethz.ch/))
 - Deep learning and theorem proving ([web](https://research.google.com/pubs/pub45813.html), [pdf](https://arxiv.org/pdf/1701.06972))
-- Invariant and specification learning
+- Invariant and specification learning ([pdf](http://old.automata.rwth-aachen.de/download/papers/loeding/CAV-GLMN14.pdf))
 
 From these topics we chose "explaining machine learning" to start with.
 
