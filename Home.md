@@ -17,4 +17,4 @@ Next meeting (May 7): Daniel will moderate a discussion on safety and robustness
 | Meeting day | Topic | Link to paper | Moderator |
 | --- | --- | --- | --- |
 | May 21, 2018 | Explaining ML | TBD | Fabio |
-| May 7, 2018 | Safety of Neural Networks via abstract interpretation | [AI2](https://www.sri.inf.ethz.ch/papers/sp2018.pdf) | Daniel |
+| May 7, 2018 | Safety of neural networks via abstract interpretation | [AI2](https://www.sri.inf.ethz.ch/papers/sp2018.pdf) | Daniel |
