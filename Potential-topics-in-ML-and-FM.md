@@ -13,7 +13,9 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
 
 # Resources
 - Machine learning and formal methods at [Dagstuhl](https://www.dagstuhl.de/en/program/calendar/semhp/?semnr=17351)
-- Workshop on Learning in Verification, [LiVe'18](https://www7.in.tum.de/~kretinsk/LiVe2018.html) [LiVe'17](https://www7.in.tum.de/~kretinsk/LiVe2017.htm)
+- Workshop on learning in verification, [LiVe'18](https://www7.in.tum.de/~kretinsk/LiVe2018.html) [LiVe'17](https://www7.in.tum.de/~kretinsk/LiVe2017.htm)
+- Summit on machine learning meets formal methods [FLoC'18](http://www.floc2018.org/summit-on-machine-learning/)
+- Logic and learning school, [FOPSS](http://fopss18.mimuw.edu.pl/)
 
 # Overview
 Potential topics around the intersection of Machine Learning (ML), Formal Methods (FM), Programming Languages (PL) and Logic.
