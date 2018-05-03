@@ -9,8 +9,6 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
 - Deep learning and theorem proving ([web](https://research.google.com/pubs/pub45813.html), [pdf](https://arxiv.org/pdf/1701.06972))
 - Invariant and specification learning ([pdf](http://old.automata.rwth-aachen.de/download/papers/loeding/CAV-GLMN14.pdf))
 
-From these topics we chose "explaining machine learning" to start with.
-
 # Overview
 Potential topics around the intersection of Machine Learning (ML), Formal Methods (FM), Programming Languages (PL) and Logic.
 
