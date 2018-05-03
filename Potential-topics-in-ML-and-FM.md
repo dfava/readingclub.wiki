@@ -5,7 +5,9 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
 - Synthesis of programs
 - Explaining Machine learning
 - Random testing and ML
-- AI safety via abstract interpretation ([AI2](http://ai2.ethz.ch/))
+- Verification of Neural Networks
+  - Neural network safety and robustness via abstract interpretation ([AI2](http://ai2.ethz.ch/), [pdf](https://www.sri.inf.ethz.ch/papers/sp2018.pdf))
+  - Efficient SMT solver for verifying neural networks ([Reluplex](https://github.com/guykatzz/ReluplexCav2017), [pdf](https://arxiv.org/pdf/1702.01135))
 - Deep learning and theorem proving ([web](https://research.google.com/pubs/pub45813.html), [pdf](https://arxiv.org/pdf/1701.06972))
 - Invariant and specification learning ([pdf](http://old.automata.rwth-aachen.de/download/papers/loeding/CAV-GLMN14.pdf))
 
