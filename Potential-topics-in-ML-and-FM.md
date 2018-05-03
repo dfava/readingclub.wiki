@@ -1,15 +1,15 @@
 # Narrowing it down
 From the list of topics in the [Overview](https://github.com/dfava/readingclub/wiki/Potential-topics-in-ML-and-FM/_edit#overview) and other discussions, we compiled the following sub-list that seems interesting to the participants of our first meeting:
 
-- Probabilistic programming languages
-- Synthesis of programs
-- Explaining Machine learning
-- Random testing and ML
 - Verification of Neural Networks
   - Neural network safety and robustness via abstract interpretation ([AI2](http://ai2.ethz.ch/), [pdf](https://www.sri.inf.ethz.ch/papers/sp2018.pdf))
   - Efficient SMT solver for verifying neural networks ([Reluplex](https://github.com/guykatzz/ReluplexCav2017), [pdf](https://arxiv.org/pdf/1702.01135))
 - Deep learning and theorem proving ([web](https://research.google.com/pubs/pub45813.html), [pdf](https://arxiv.org/pdf/1701.06972))
 - Invariant and specification learning ([pdf](http://old.automata.rwth-aachen.de/download/papers/loeding/CAV-GLMN14.pdf))
+- Explaining Machine learning
+- Synthesis of programs
+- Probabilistic programming languages
+- Random testing and ML
 
 # Overview
 Potential topics around the intersection of Machine Learning (ML), Formal Methods (FM), Programming Languages (PL) and Logic.
