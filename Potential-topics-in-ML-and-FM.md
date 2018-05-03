@@ -8,6 +8,7 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
 - Invariant and specification learning ([pdf](http://old.automata.rwth-aachen.de/download/papers/loeding/CAV-GLMN14.pdf))
 - Explaining Machine learning
 - Synthesis of programs
+  - Syntax-guided synthesis ([pdf](https://cloudfront.escholarship.org/dist/prd/content/qt1g67m7hp/qt1g67m7hp.pdf))
 - Probabilistic programming languages
 - Random testing and ML
 
