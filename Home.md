@@ -19,4 +19,4 @@ Next meeting (May 7, 2pm, room 9460 at OJD): Daniel will moderate a discussion o
 | May 21, 2018 | Explaining ML | TBD | Fabio |
 | May 7, 2018 | Safety and robustness of neural networks via abstract interpretation | [AI2](https://www.sri.inf.ethz.ch/papers/sp2018.pdf) | Daniel |
 
-Our meetings are every-other Monday at 2pm on room 9460 at Ole Johan Dahls hus.
+Our meetings are every-other Monday at 2pm, room 9460 at Ole Johan Dahls hus.
