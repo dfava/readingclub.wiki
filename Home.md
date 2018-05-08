@@ -14,9 +14,8 @@ See [Organization](https://github.com/dfava/readingclub/wiki/Organization) for h
 
 Next meeting (May 7, 2pm, room 9460 at OJD): Daniel will moderate a discussion on safety and robustness of neural networks with abstract interpretation, [AI2](https://www.sri.inf.ethz.ch/papers/sp2018.pdf).
 
-| Meeting day | Topic | Link to paper | Moderator |
-| --- | --- | --- | --- |
-| May 21, 2018 | Explaining ML | TBD | Fabio |
-| May 7, 2018 | Safety and robustness of neural networks via abstract interpretation | [AI2](https://www.sri.inf.ethz.ch/papers/sp2018.pdf) | Daniel |
+| Meeting day | Topic | Paper | Notes | Moderator |
+| --- | --- | --- | --- | --- |
+| May 7, 2018 | Safety and robustness of neural networks via abstract interpretation | [AI2](https://www.sri.inf.ethz.ch/papers/sp2018.pdf) | [notes](https://github.com/dfava/readingclub/wiki/Notes-on-AI2) |  Daniel |
 
 Our meetings are every-other Monday at 2pm, room 9460 at Ole Johan Dahls hus.
