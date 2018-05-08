@@ -1,3 +1,8 @@
+These are notes on our discussion about the [AI2](https://www.sri.inf.ethz.ch/papers/sp2018.pdf) paper.
+
+     AI2: Safety and Robustness Certification of Neural Networks with Abstract Interpretation
+     Timon Gehr, Matthew Mirman, Dana Drachsler-Cohen, Petar Tsankov, Swarat Chaudhuri, Martin Vechev
+
 ### Background and motivation
 
 The paper is *not* about learning per se. Instead, it is about analyzing neural networks that have already been learned. The goal is to be able to prove that a neural network is robust to *adversarial examples.*
