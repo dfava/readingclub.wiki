@@ -1,17 +1,26 @@
 # Narrowing it down
-From the list of topics in the [Overview](https://github.com/dfava/readingclub/wiki/Potential-topics-in-ML-and-FM/_edit#overview) and other discussions, we compiled the following sub-list that seems interesting to the participants of our first meeting:
+From the list of topics in the [Overview](https://github.com/dfava/readingclub/wiki/Potential-topics-in-ML-and-FM/_edit#overview) and other discussions, we compiled the following sub-list that seems interesting to the participants of our first meeting.
 
+#### Programming languages / formal methods for ML/AI/statistics
 - Verification of Neural Networks
   - Neural network safety and robustness via abstract interpretation ([AI2](http://ai2.ethz.ch/), [pdf](https://www.sri.inf.ethz.ch/papers/sp2018.pdf))
   - Efficient SMT solver for verifying neural networks ([Reluplex](https://github.com/guykatzz/ReluplexCav2017), [pdf](https://arxiv.org/pdf/1702.01135))
+- Programming ML
+  - TensorFlow ([pdf](https://arxiv.org/pdf/1603.04467))
+  - Probabilistic programming languages
+- Interactive proof assistant and ML ([pdf](https://arxiv.org/pdf/1706.08605))
+
+#### ML/AI/statistics towards programming / formal methods
 - Deep learning and theorem proving ([web](https://research.google.com/pubs/pub45813.html), [pdf](https://arxiv.org/pdf/1701.06972))
 - Invariant and specification learning ([pdf](http://old.automata.rwth-aachen.de/download/papers/loeding/CAV-GLMN14.pdf))
-- Explaining Machine learning
 - Synthesis of programs
   - Syntax-guided synthesis ([pdf](https://cloudfront.escholarship.org/dist/prd/content/qt1g67m7hp/qt1g67m7hp.pdf))
-  - TensorFlow
-  - Probabilistic programming languages
 - Random testing and ML
+
+#### Other
+- Explaining Machine learning
+- PAC learning
+
 
 # Resources
 - Machine learning and formal methods at [Dagstuhl](https://www.dagstuhl.de/en/program/calendar/semhp/?semnr=17351)
