@@ -6,9 +6,9 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
   - Neural network safety and robustness via abstract interpretation ([AI2](http://ai2.ethz.ch/), [pdf](https://www.sri.inf.ethz.ch/papers/sp2018.pdf))
   - Efficient SMT solver for verifying neural networks ([Reluplex](https://github.com/guykatzz/ReluplexCav2017), [pdf](https://arxiv.org/pdf/1702.01135))
 - Programming ML
-  - TensorFlow ([pdf](https://arxiv.org/pdf/1603.04467))
+  - [TensorFlow](https://www.tensorflow.org/) ([pdf](https://arxiv.org/pdf/1603.04467))
   - Probabilistic programming languages
-- Interactive proof assistant and ML ([pdf](https://arxiv.org/pdf/1706.08605))
+- Interactive proof assistant and ML ([Certigrad](https://github.com/dselsam/certigrad), [pdf](https://arxiv.org/pdf/1706.08605))
 
 #### ML/AI/statistics towards programming / formal methods
 - Deep learning and theorem proving ([web](https://research.google.com/pubs/pub45813.html), [pdf](https://arxiv.org/pdf/1701.06972))
