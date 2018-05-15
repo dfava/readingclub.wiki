@@ -6,6 +6,7 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
   - Neural network safety and robustness via abstract interpretation ([AI2](http://ai2.ethz.ch/), [pdf](https://www.sri.inf.ethz.ch/papers/sp2018.pdf))
   - Efficient SMT solver for verifying neural networks ([Reluplex](https://github.com/guykatzz/ReluplexCav2017), [pdf](https://arxiv.org/pdf/1702.01135))
   - Safety Verification of Deep Neural Networks ([pdf](https://arxiv.org/pdf/1610.06940))
+  - Concolic Testing for Deep Neural Networks ([pdf](https://arxiv.org/pdf/1805.00089))
 - Programming ML
   - [TensorFlow](https://www.tensorflow.org/) ([pdf](https://arxiv.org/pdf/1603.04467))
   - Probabilistic programming languages
