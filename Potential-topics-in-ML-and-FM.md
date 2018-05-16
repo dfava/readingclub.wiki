@@ -10,7 +10,9 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
 - Programming ML
   - [TensorFlow](https://www.tensorflow.org/) ([pdf](https://arxiv.org/pdf/1603.04467))
   - Probabilistic programming languages
-- Interactive proof assistant and ML ([Certigrad](https://github.com/dselsam/certigrad), [pdf](https://arxiv.org/pdf/1706.08605))
+- Interactive proof assistant and ML
+  - [Certigrad](https://github.com/dselsam/certigrad) ([pdf](https://arxiv.org/pdf/1706.08605))
+    - [Lean](https://github.com/leanprover/lean) theorem prover (dependent type theory [pdf](https://arxiv.org/pdf/1505.04324), system description [pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.710.362&rep=rep1&type=pdf))
 
 #### ML/AI/statistics towards programming / formal methods
 - Deep learning and theorem proving ([web](https://research.google.com/pubs/pub45813.html), [pdf](https://arxiv.org/pdf/1701.06972))
