@@ -40,5 +40,10 @@ Abstract domains have abstract transformers associated with them.  For example, 
 
 In order to be able to implement an abstract neural network with ReLU, the abstract domain needs to support the mathematical operations used in affine transformations as well as the mathematical operations required by the ReLU activation function.
 
+*Note:*  Affine transformations include shear. Shear turns, for example, a square into a parallelogram without right angles. If we are in the box domain, the abstract transformers need to take shear into account by re-boxing resulting geometric object in order to remain in the box domain. Note also that affine transformations are naturally handled by the polyhedron domain; for example, shearing of a polyhedron results in another polyhedron.
 
+### Soundness
 
+We informally sketch how one can show that operating at the abstract level makes sense, meaning, that it is safe to derive conclusions about the concrete domain from an analysis of the abstract domain.
+
+Let ```T``` be an operation in the concrete domain and ```T#``` be the corresponding operation in the abstract domain. Recall that ```α``` is the abstraction function and that ```α(S)``` is an element of the abstract domain which over approximates ```S```. We can show that an abstraction is sound by showing that, if we apply ```T``` to ```S``` and we apply ```T#``` to ```α(S)```, then the resulting object in the abstract domain remains an over approximation of the resulting objects of the concrete domain. If that is the case, we say that the abstract domain simulates the concrete domain.
