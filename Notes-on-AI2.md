@@ -5,7 +5,7 @@ These are notes on the [AI2](https://www.sri.inf.ethz.ch/papers/sp2018.pdf) pape
 
 ### Background and motivation
 
-The paper is *not* about learning per se. Instead, it is about analyzing neural networks that have already been learned. The goal is to be able to prove that a neural network is robust to *adversarial examples.*
+The paper is *not* about learning per se. Instead, it is about analyzing neural networks that have already been learned. The goal is to be able to prove that a neural network is robust to sets of *adversarial examples.*
 
 Let ```i``` be an image, ```n``` be a neural network, and ```l = n(i)``` be the label attributed to ```i``` by ```n```. An adversarial example is an image ```i'``` created by performing small perturbations on ```i``` with the objective of "tricking" the neural network into mislabeling ```i'```. Robustness against adversarial attacks involves a notion of continuity: Small perturbations to the input image should not cause large perturbations to the resulting label. In other words:
 
@@ -13,7 +13,7 @@ Let ```i``` be an image, ```n``` be a neural network, and ```l = n(i)``` be the 
 Informally, the goal is to prove that, if ```n(i) = l```, then for all ```i' ∈ P(i)```, ```n(i') = l'``` where the "distance" between ```l``` and ```l'``` is small.
 
 ### Intermediate representation
-The paper restricts itself to *feed-forward* neural networks. These are directed acyclic graphs. There are no feedback loops. The restriction to feed-forward neural networks is important. It allows us to map a neural network into a simple programming model called *conditional affine transformation* functions (CAT functions). This programming model has no loops and only bounded recursion.  Removing unbounded loops and recursion significantly simplify the analysis.
+The paper restricts itself to *feed-forward* neural networks (including *convolutional* neural networks). These are directed acyclic graphs. There are no feedback loops. The restriction to feed-forward neural networks is important. It allows us to map a neural network into a simple programming model called *conditional affine transformation* functions (CAT functions). This programming model has no loops and only bounded recursion.  Removing unbounded loops and recursion significantly simplify the analysis.
 
 Section 2 of the paper explains how one can translate a feed-forward neural network into CAT functions. The analysis via abstract interpretation is then performed on the CAT functions representing the neural network.
 
@@ -28,11 +28,27 @@ N(S) = {n(s) | for all s ∈ S}
 
 We have lifted the definition of neural network by going from ```n``` to ```N```.  So far, however, we have only swept the dust under the rug; meaning, to speak about the behavior of ```N```, we still need to evaluate ```n(s)``` for all ```s ∈ S```. When it comes to proving robustness against adversarial attacks, the size of ```S``` is prohibitively large.
 
+```
+S∈P(I) --- N ---> M∈P(L)
+ ^
+ | lifting
+ |
+i∈I  ---- n ----> l∈L
+```
+
 Here is where abstract interpretation comes into play. We abstract a set of images ```S``` into a single mathematical object ```A``` and we analyze the behavior of the neural network on ```A```. But we need to think about what it means to operate on this abstract image. Since this abstract object is no longer an image or a set of images, we cannot apply ```n``` or ```N``` to it. Instead, we need to formulate a corresponding "abstract" neural network, say ```N'```, that operates on abstract images. This is discussed on sections 3 and 4 of the paper.
 
 ### Abstract interpretation
 
 The paper looks into three abstract domains: box, zonotopes, and polyhedron.  Let ```αx({i})``` be the abstract version of image ```i``` in the box domain.  What this means is, as opposed to an image ```i```, computing ```αx({i})``` gives us a set of inequalities that define a bounding box around the image ```i```.  This set of inequalities is a finite representation (a finite set of inequalities) for a potentially infinite number of images (all the images that fall inside the box).  Similarly, let ```αz({i})``` be a zonotope around an image ```i``` and ```αp({i})``` a polyhedron.
+
+```
+αx({i}) --- N# --> αx({l})
+ ^
+ | abstracting
+ |
+i∈I  ---- n ----> l∈L
+```
 
 *Note:*  We put curly brackets ```{}``` around ```i``` because abstraction functions are usually defined from a set of concrete elements as opposed to from a single element.  In the discussion so far, we spoken of a single image, so, we use brackets to turn the image into a set.
 
