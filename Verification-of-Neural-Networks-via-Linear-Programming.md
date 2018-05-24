@@ -1,4 +1,4 @@
-<sup>author: Daniel S. Fava</sup>
+<sup>author: [Daniel S. Fava](http://www.danielfava.com)</sup>
 
 Below we explain how to check the robustness of a neural network and how to systematically create [adversarial examples](https://blog.openai.com/adversarial-example-research/) using linear programming.  An adversarial image is an image that is altered just enough for a neural network to misclassify it.  The original image and the altered (adversarial) one are indistinguishable to the human eye:
 
