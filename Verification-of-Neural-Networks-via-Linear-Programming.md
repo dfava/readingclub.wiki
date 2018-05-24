@@ -118,19 +118,18 @@ for (var,val) in formula_components:
 
 The output of one neuron is the application of [ReLU](https://en.wikipedia.org/wiki/Rectifier_(neural_networks)) to the dot-product of the neuron's weights and the neuron's inputs.
 
+
 $ y = ReLU(\mathbf{w} . \mathbf{x}) = max(0, \mathbf{w} . \mathbf{x}) $
 
 The operation of the neuron can then be expressed as a logic formula:
 
-$
 \begin{align*}
 ( y == \mathbf{w} . \mathbf{x} \land y > 0) \\
 \lor ( y == 0 \land \mathbf{w} . \mathbf{x} \leq 0)
 \end{align*}
-$
 
 There will be one such logical formula per neuron.
-The operation of the neural network is the conjunction of all these formulas.  **If we distribute the terms over the conjunctions, we will end up with a formula in DNF-form.**  Note that there will be $2^n$ clauses in the DNF formula, where $n$ are the number of neurons.  This is the exponential blow-up we mentioned earlier.
+The operation of the neural network is the conjunction of all these formulas.  **If we distribute the terms over the conjunctions, we will end up with a formula in DNF-form.**  Note that there will be 2<sup>n</sup> clauses in the DNF formula, where n are the number of neurons.  This is the exponential blow-up we mentioned earlier.
 
 ```python
 dnf_formula = formula_components_to_dnf(formula_components)
@@ -214,8 +213,8 @@ for clause in dnf_formula:
 **(Observation 2) Each clause in the DNF formula covers a convex region of the input space.  This convex region is determined by a system of linear relations.**  
 
 We will use observation 1 and 2 to craft an adversarial image as follows:
-Starting with an image $i$ such that $n(i)=1$, meaning, the output of the neural network $n$ on $i$ is 1.
-For each convex region whose output is 0 check if the input image $i+\delta$ is in its preimage.  Since each convex region is defined by a system of linear relations, the check can be performed using linear programming.
+Starting with an image ```i``` such that ```n(i)=1```, meaning, the output of the neural network ```n``` on ```i``` is 1.
+For each convex region whose output is 0 check if the input image ```i+d``` is in its preimage, where ```d``` is a small delta.  Since each convex region is defined by a system of linear relations, the check can be performed using linear programming.
 
 ### Starting image
 
@@ -266,7 +265,7 @@ print(in_img_str)
 
 
 ### Going over the DNF clauses
-There are $2^n$ clauses in the DNF formula, where $n$ are the number of neurons.  
+There are 2<sup>n</sup> clauses in the DNF formula, where n are the number of neurons.  
 Half of them are true when the output neuron fires and the other half are true when it does not.  Our neural network has 3 neurons, so there are 8 clauses in its DNF formula, 4 of these clauses classify images with label 0.  Since we are starting with an image whose label is 1 and we are looking for an adversarial image similar to the starting image but whose classification is 0, we need to evaluate four of the DNF clauses.
 
 Let's start with this clause here:
@@ -434,3 +433,4 @@ plt.show()
 We walked through an example showing how to check the robustness of a neural network and how to systematically create adversarial examples in Python using linear programming.
 The worst case runtime for the technique is very poor, and would not scale well to complex neural networks.  However, with more engineering, we can achieve better performance on average.
 One idea, described [here](https://arxiv.org/pdf/1702.01135), is to extend simplex in order to handle ReLU.
+
