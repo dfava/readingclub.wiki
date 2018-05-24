@@ -11,7 +11,7 @@
  1. compute a logic formula in disjunctive-normal-form (DNF) that captures the behavior of the neural-network,
  1. pick an image that is correctly classified and then solve a system of linear equalities/inequalities for each clause of the DNF.  If the linear system has a solution, the solution will be an adversarial example.
  
- You can experiment with the source code (Python3 jupyter notebook) as you follow along.
+ You can experiment with the [source code](https://github.com/dfava/readingclub/tree/master/src/nn_verif_via_lp) (Python3 jupyter notebook) as you follow along.
  
  # Training the neural network
  
