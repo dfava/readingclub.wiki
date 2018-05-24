@@ -16,5 +16,5 @@ Next meeting (May 22, 2pm, room 9460 at OJD): Discussion on SMT solving for veri
 
 | Meeting day | Topic | Paper | Notes | Moderator |
 | --- | --- | --- | --- | --- |
-| May 22, 2018 | SMT solving for verifying neural networks | [Reluplex](https://arxiv.org/pdf/1702.01135) | tbd |  Daniel |
+| May 22, 2018 | SMT solving for verifying neural networks | [Reluplex](https://arxiv.org/pdf/1702.01135) | [html](https://github.com/dfava/readingclub/wiki/Verification-of-Neural-Networks-via-Linear-Programming) |  Daniel |
 | May 7, 2018 | Safety and robustness of neural networks via abstract interpretation | [AI2](https://www.sri.inf.ethz.ch/papers/sp2018.pdf) | [html](https://github.com/dfava/readingclub/wiki/Notes-on-AI2), [pdf](https://github.com/dfava/readingclub/blob/master/notes/notes.gehr2018ai2.pdf) |  Daniel |
