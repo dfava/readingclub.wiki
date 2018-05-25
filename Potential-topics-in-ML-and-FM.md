@@ -22,7 +22,7 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
 - Random testing and ML
 
 #### Other
-- Explaining Machine learning
+- Interpretable machine learning
 - PAC learning
 
 
