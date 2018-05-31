@@ -12,7 +12,7 @@
  1. pick an image that is correctly classified and then solve a system of linear equalities/inequalities for each clause of the DNF.  If the linear system has a solution, the solution will be an adversarial example.
  
  You can experiment with the [source code](https://github.com/dfava/readingclub/tree/master/src/nn_verif_via_lp) (Python3 jupyter notebook) as you follow along.
-If you don't have Python/Jupyter, you can still follow along here: [![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/dfava/readingclub/master?filepath=src%2Fnn_verif_via_lp).
+If you don't have Python/Jupyter, you can still follow along here: [![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/dfava/readingclub/master?filepath=src%2Fnn_verif_via_lp)
 
  # Training the neural network
  
