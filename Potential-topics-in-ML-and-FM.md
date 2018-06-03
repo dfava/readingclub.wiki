@@ -10,6 +10,7 @@ From the list of topics in the [Overview](https://github.com/dfava/readingclub/w
 - Programming ML
   - [TensorFlow](https://www.tensorflow.org/) ([pdf](https://arxiv.org/pdf/1603.04467))
   - Probabilistic programming languages
+  - This is more on the HW side, but ARM has announced [project trillium](https://www.arm.com/news/2018/02/arm-project-trillium-offers-the-industrys-most-scalable-versatile-ml-compute-platform) 
 - Interactive proof assistant and ML
   - [Certigrad](https://github.com/dselsam/certigrad) ([pdf](https://arxiv.org/pdf/1706.08605))
     - [Lean](https://github.com/leanprover/lean) theorem prover (dependent type theory [pdf](https://arxiv.org/pdf/1505.04324), system description [pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.710.362&rep=rep1&type=pdf))
