@@ -12,7 +12,7 @@ See [Organization](https://github.com/dfava/readingclub/wiki/Organization) for h
 
 ## Calendar
 
-Next meeting (June 12, 2pm, room 9460 at OJD).
+We will take a break in July / August.
 
 | Meeting day | Topic | Paper | Notes | Moderator |
 | --- | --- | --- | --- | --- |
