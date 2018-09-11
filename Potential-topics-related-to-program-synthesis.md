@@ -1,0 +1,8 @@
+- Generating program invariants
+  - ICE: A robust framework for learning invariants [pdf](http://old.automata.rwth-aachen.de/download/papers/loeding/CAV-GLMN14.pdf)
+- Synthesis and type theory
+  - Example-Directed Synthesis: A Type-Theoretic Interpretation [pdf](http://www.cs.princeton.edu/%7Edpw/papers/type-synthesis-popl-2016.pdf)
+- Syntax-guided synthesis problem (SyGuS) and Counter Example Guided Inductive Synthesis (CEGIS), [pdf](https://cloudfront.escholarship.org/dist/prd/content/qt1g67m7hp/qt1g67m7hp.pdf)
+- Sketching
+- Surveys
+  - Survey by Alex Polozov [html](https://alexpolozov.com/blog/program-synthesis-2018/)
