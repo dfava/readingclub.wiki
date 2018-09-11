@@ -6,7 +6,7 @@ We are a reading club interested in topics related to programming languages (PL)
 - the intersection of PL or FM with other areas, such as:
   - security; for example, information flow
   - [machine learning](https://github.com/dfava/readingclub/wiki/Potential-topics-in-ML-and-FM); for example, ML for discovering program invariants
-  - synthesis; for example, synthesis of programs from examples or specification
+  - [synthesis](https://github.com/dfava/readingclub/wiki/Potential-topics-related-to-program-synthesis); for example, synthesis of programs from examples or specification
 
 See [Organization](https://github.com/dfava/readingclub/wiki/Organization) for how we plan to hold  meetings and [Aspirational rules](https://github.com/dfava/readingclub/wiki/Aspirational-Rules) for guidance on participation.
 
