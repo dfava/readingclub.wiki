@@ -4,5 +4,7 @@
   - Example-Directed Synthesis: A Type-Theoretic Interpretation [pdf](http://www.cs.princeton.edu/%7Edpw/papers/type-synthesis-popl-2016.pdf)
 - Syntax-guided synthesis problem (SyGuS) and Counter Example Guided Inductive Synthesis (CEGIS), [pdf](https://cloudfront.escholarship.org/dist/prd/content/qt1g67m7hp/qt1g67m7hp.pdf)
 - Sketching
+- Via Domain Specific Languages (DSL)
+  - Rosette [pdf](https://homes.cs.washington.edu/~bornholt/post/building-synthesizer.html)
 - Surveys
   - Survey by Alex Polozov [html](https://alexpolozov.com/blog/program-synthesis-2018/)
