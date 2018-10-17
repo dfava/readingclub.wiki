@@ -14,6 +14,7 @@ See [Organization](https://github.com/dfava/readingclub/wiki/Organization) for h
 
 | Meeting day | Topic | Paper | Notes | Moderator |
 | --- | --- | --- | --- | --- |
+| Nov. 16, 2018 | Logic & AI |  | -- | Anders Jakob |
 | August 31, 2018 | Program synthesis: example-directed type-theoretic | [popl16frankle](http://www.cs.princeton.edu/~dpw/papers/type-synthesis-popl-2016.pdf) | -- | Martin Steffen |
 | June 12, 2018 | Method to fool deep neural networks | [DeepFool](https://www.cv-foundation.org/openaccess/content_cvpr_2016/papers/Moosavi-Dezfooli_DeepFool_A_Simple_CVPR_2016_paper.pdf) | [pdf](https://github.com/dfava/readingclub/blob/master/notes/slides.dezfooli2016deepfool.pdf) |  Daniel Bakkelund |
 | May 22, 2018 | SMT solving for verifying neural networks | [Reluplex](https://arxiv.org/pdf/1702.01135) | [html](https://github.com/dfava/readingclub/wiki/Verification-of-Neural-Networks-via-Linear-Programming) |  Daniel Fava |
