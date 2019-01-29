@@ -12,11 +12,17 @@ See [Organization](https://github.com/dfava/readingclub/wiki/Organization) for h
 
 ## Calendar
 
+| Meeting day | Topic | Paper | Notes | Moderator |
+| --- | --- | --- | --- | --- |
+| Feb 1st, 2019 | PAC learning|  |  | Martin Steffen | 
+
+## Past meetings
+
 <!-- |  | Program Synthesis from Polymorphic Refinement Types| [pldi16polikarpova](https://dl.acm.org/ft_gateway.cfm?id=2908093&type=pdf) |  |  | -->
 
 | Meeting day | Topic | Paper | Notes | Moderator |
 | --- | --- | --- | --- | --- |
-| Nov. 23, 2018 | Logic & AI |  | [slides](https://goo.gl/TsL46P), [notes](https://goo.gl/AGncPX) | Anders Jakob | 
+| Nov. 23, 2018 | Logic & AI | n/a | [slides](https://goo.gl/TsL46P), [notes](https://goo.gl/AGncPX) | Anders Jakob | 
 | Nov. 16, 2018 | Local type inference | [pierce2000local](https://dl.acm.org/citation.cfm?id=345100) | [pdf](https://github.com/dfava/readingclub/blob/master/notes/notes.pierce2000local.pdf) | Martin Steffen |
 | Nov. 9, 2018 | Liquid types| [rondon2008liquid](https://dl.acm.org/citation.cfm?id=1375602) | notes [pdf](https://github.com/dfava/readingclub/blob/master/notes/notes.rondon2008liquid.pdf), background [pdf](https://github.com/dfava/readingclub/blob/master/notes/notes.background.types.pdf) | Martin Steffen |
 | August 31, 2018 | Program synthesis: example-directed type-theoretic | [frankle2016example](http://www.cs.princeton.edu/~dpw/papers/type-synthesis-popl-2016.pdf) | n/a | Martin Steffen |
