@@ -23,7 +23,7 @@ See [Organization](https://github.com/dfava/readingclub/wiki/Organization) for h
 
 | Meeting day | Topic | Paper | Notes | Moderator / Presenter |
 | --- | --- | --- | --- | --- |
-| March 29, 2019 | An introduction to Agda |  | --- | Peter Dybjer |
+| March 29, 2019 | An introduction to Agda |  |  | Peter Dybjer |
 | March 22, 2019 | Type theory |  | [slides Agda](https://github.com/dfava/readingclub/blob/master/notes/agda/agda_slides.pdf), [code](https://github.com/dfava/readingclub/blob/master/notes/agda/examples.agda) | Martin Steffen <br/> Daniel Fava | 
 | Feb 1st, 2019 | PAC learning|  |  | Martin Steffen | 
 | Nov. 23, 2018 | Logic & AI |  | [slides](https://goo.gl/TsL46P), [notes](https://goo.gl/AGncPX) | Anders Jakob | 
