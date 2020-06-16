@@ -4,7 +4,7 @@ We are a reading club interested in topics related to programming languages (PL)
 - software engineering (SWE)
 - programming languages (PL)
 - formal methods (FM)
-- the intersection of PL or FM with other areas, such as:
+- the intersection of SWE, PL or FM with other areas, such as:
   - security; for example, information flow
   - [machine learning](https://github.com/dfava/readingclub/wiki/Potential-topics-in-ML-and-FM); for example, ML for discovering program invariants
   - [synthesis](https://github.com/dfava/readingclub/wiki/Potential-topics-related-to-program-synthesis); for example, synthesis of programs from examples or specification
