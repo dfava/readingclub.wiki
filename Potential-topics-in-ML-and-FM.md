@@ -1,7 +1,7 @@
 # Narrowing it down
 From the list of topics in the [Overview](https://github.com/dfava/readingclub/wiki/Potential-topics-in-ML-and-FM/_edit#overview) and other discussions, we compiled the following sub-list that seems interesting to the participants of our first meeting.
 
-#### Programming languages / formal methods for ML/AI/statistics
+#### Software Engineering / Programming languages / formal methods for ML/AI/statistics
 - Verification of Neural Networks
   - Neural network safety and robustness via abstract interpretation ([AI2](http://ai2.ethz.ch/), [pdf](https://www.sri.inf.ethz.ch/papers/sp2018.pdf))
   - Efficient SMT solver for verifying neural networks ([Reluplex](https://github.com/guykatzz/ReluplexCav2017), [pdf](https://arxiv.org/pdf/1702.01135))
